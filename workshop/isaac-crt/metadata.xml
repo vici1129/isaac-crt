@@ -17,7 +17,7 @@ Download Isaac CRT separately to use the graphics effects.[/b]
 F7: CRT Core / CRT Studio / LCD Light / LCD Strong / VHS / Off
 F6: Toggle curvature for CRT/VHS or ghosting for LCD.
 ]]></description>
-    <version>1.0.1</version>
+    <version>1.0.2</version>
     <visibility>Private</visibility>
     <tag id="Graphics"/>
     <tag id="Lua"/>
