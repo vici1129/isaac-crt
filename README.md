@@ -30,6 +30,21 @@ With REPENTOGON, place it beside `Repentogon/isaac-ng.exe`.
 Launch through Steam. Linux and Steam Deck also need a Steam Launch Option:
 see [INSTALL.txt](INSTALL.txt) for installation and removal.
 
+## Updates
+
+**Install and update the DLL manually.** Close Isaac, download the latest
+release and replace your Isaac CRT `opengl32.dll` in the same folder.
+Subscribing on Steam only installs the optional Workshop companion.
+
+Starting with 1.0.3, the DLL checks the companion's local version at startup.
+If it's newer, a three-second notice appears once per release. The check
+works offline. You can still use all graphics effects without subscribing.
+
+The 1.0.3 companion also briefly announces the release during play, once per
+save slot. Older DLLs don't report their version to Lua, so new subscribers
+and players already running 1.0.3 can see this message too. If 1.0.0 crashes
+at startup on AMD, update manually before launching the game again.
+
 Browse the [screenshots folder](screenshots/) for all five treatments and Off,
 or see the [changelog](CHANGELOG.md).
 
