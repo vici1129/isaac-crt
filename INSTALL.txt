@@ -5,12 +5,6 @@ Copy opengl32.dll from this package beside isaac-ng.exe.
 With REPENTOGON, place it beside Repentogon/isaac-ng.exe in the game folder.
 On Windows, launch through Steam. On Linux, set the launch option below first.
 
-UPDATES
-The optional Workshop companion provides offline update notices from 1.0.3
-onward. It never installs or updates the DLL. Close Isaac and replace your
-Isaac CRT opengl32.dll with the copy from the latest GitHub release.
-https://github.com/vici1129/isaac-crt/releases/latest
-
 LINUX / STEAM DECK
 In Steam: Isaac > Properties > General > Launch Options. Paste one option:
 Standard Proton:

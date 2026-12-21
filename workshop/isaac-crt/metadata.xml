@@ -5,12 +5,8 @@
     <description><![CDATA[Isaac CRT adds CRT, LCD and VHS effects to
 The Binding of Isaac: Repentance+.
 
-[b]Install and update the DLL manually from GitHub.[/b]
-Subscribing adds a companion mod. It never downloads or installs the graphics effects.
-
-Starting with DLL 1.0.3, a newer Workshop version triggers a three-second startup notice once per release. The check works offline. The DLL also works without a subscription.
-
-For 1.0.3, the enabled companion briefly announces the release once per save slot, even if you already have it. Lua cannot check your DLL version.
+[b]Subscribing only adds an entry to the Mods menu.
+Download Isaac CRT separately to use the graphics effects.[/b]
 
 [url=https://github.com/vici1129/isaac-crt/releases/latest]Download Isaac CRT[/url]
 [url=https://github.com/vici1129/isaac-crt/blob/main/INSTALL.txt]Installation instructions[/url]
