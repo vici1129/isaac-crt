@@ -1,10 +1,11 @@
 # Changelog
 
-## 1.0.3 (unreleased)
+## 1.0.3
 
-- Added an optional offline update notice for Workshop subscribers.
-  DLL installation and updates remain manual.
-- Reduced LCD startup work and freed treatment textures when switching Off.
+- Improved LCD startup performance and Ghosting resource management.
+- Reduced GPU memory usage when switching effects Off.
+- Improved rendering stability and recovery from temporary GPU resource failures.
+- Added offline update notifications for Workshop subscribers. DLL updates remain manual.
 
 ## 1.0.2
 
